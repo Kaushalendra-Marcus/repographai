@@ -828,9 +828,15 @@ footer::before{content:'';position:absolute;left:50%;top:-200px;transform:transl
 .foot-copy{font-family:var(--fm);font-size:8px;letter-spacing:.02em;color:#5d5c6d}
 .to-top{font-family:var(--fm);font-size:8px;letter-spacing:.08em;text-transform:uppercase;color:#7e7d90;text-decoration:none;transition:color .2s}
 .to-top:hover{color:#fff}
-.foot-giant{margin-top:10px;padding-top:12px;padding-bottom:30px;border-top:1px solid rgba(255,255,255,.07);overflow:hidden}
+.foot-giant{margin-top:10px;padding-top:12px;padding-bottom:10px;border-top:1px solid rgba(255,255,255,.07);overflow:hidden}
 .fg-cap{font-family:var(--fm);font-size:7.5px;letter-spacing:.12em;text-transform:uppercase;color:#4f4e5f;margin-bottom:4px}
 .fg-cap b{font-weight:400;color:#6b7ab5}
+/* Vector Wordmark — WebGL wordmark, exact port of Originkit behaviour */
+.vector-wordmark{position:relative;overflow:hidden;width:100%;height:clamp(240px,28vw,360px);background:transparent;cursor:crosshair}
+.vector-wordmark canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.vw-label{position:absolute;left:0;top:0;opacity:.9;pointer-events:none;white-space:nowrap;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.04em;color:#dfe6ff;background:rgba(9,11,23,.92);border:1px solid rgba(142,162,255,.4);border-radius:6px;padding:4px 8px;box-shadow:0 6px 18px rgba(0,0,0,.45),0 0 14px rgba(109,134,255,.18);will-change:transform}
+.vector-wordmark.is-off canvas{opacity:.999}
+/* legacy foot-wave (kept for _solar_* / _preview_* variants) */
 .foot-wave{display:flex;justify-content:center;align-items:flex-end;width:100%;line-height:.86;letter-spacing:0;font-weight:500;margin-bottom:0;user-select:none;cursor:default;white-space:nowrap;font-family:var(--ff)}
 .fl-letter{display:inline-block;color:rgba(255,255,255,calc(.12 + var(--p,0) * .82));-webkit-text-stroke:1px rgba(142,162,255,calc(.21 + var(--p,0) * .33));transform:translateY(calc(var(--p,0) * -.09em));will-change:transform,color}
 .fl-space{width:.18em;flex-shrink:0}
